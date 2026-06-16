@@ -1,16 +1,37 @@
-# React + Vite
+# React Hooks Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+This project demonstrates advanced React Hooks using React + Vite.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Hooks Implemented
 
-## React Compiler
+### 1. useContext
+Used for global state management (User Profile data sharing across components).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 2. useRef
+Used to access DOM directly and implement auto-focus on input field.
 
-## Expanding the ESLint configuration
+### 3. useMemo
+Used for performance optimization by memoizing factorial calculation.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 4. useCallback
+Used to prevent unnecessary re-renders by memoizing functions.
+
+---
+
+## Features
+
+- User profile display and update system
+- Auto focus input field on page load
+- Factorial calculator with optimization
+- Optimized counter using React.memo + useCallback
+
+---
+
+## How to Run
+
+```bash id="run1"
+npm install
+npm run dev
